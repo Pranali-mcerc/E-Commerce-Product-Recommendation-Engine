@@ -1,0 +1,16 @@
+item_id,title,category,brand,price,desc_text,tags,total_interactions,unique_users,total_views,total_carts,total_purchases,total_event_weight,is_cold_start
+P00056,Samsung Laptop Model 56,Electronics,Samsung,40380.6,Premium quality Laptop in Electronics category by Samsung.,"electronics, laptop, samsung",25.0,24.0,19.0,4.0,2.0,41.0,0
+P01347,Dell Science Book Model 1347,Books,Dell,18440.89,Premium quality Science Book in Books category by Dell.,"books, science book, dell",25.0,23.0,20.0,3.0,2.0,39.0,0
+P03602,Samsung Moisturizer Model 3602,Beauty,Samsung,40835.84,Premium quality Moisturizer in Beauty category by Samsung.,"beauty, moisturizer, samsung",24.0,24.0,14.0,5.0,5.0,54.0,0
+P00531,Nike Gaming Mouse Model 531,Gaming,Nike,60743.69,Premium quality Gaming Mouse in Gaming category by Nike.,"gaming, gaming mouse, nike",22.0,20.0,18.0,4.0,0.0,30.0,0
+P00096,Logitech Sofa Model 96,Home,Logitech,37046.76,Premium quality Sofa in Home category by Logitech.,"home, sofa, logitech",22.0,21.0,14.0,2.0,6.0,50.0,0
+P01947,HP Sofa Model 1947,Home,HP,15623.58,Premium quality Sofa in Home category by HP.,"home, sofa, hp",22.0,22.0,13.0,8.0,1.0,42.0,0
+P00872,Apple Air Conditioner Model 872,Appliances,Apple,49714.53,Premium quality Air Conditioner in Appliances category by Apple.,"appliances, air conditioner, apple",22.0,22.0,18.0,4.0,0.0,30.0,0
+P03708,Puma Wallet Model 3708,Accessories,Puma,16479.46,Premium quality Wallet in Accessories category by Puma.,"accessories, wallet, puma",21.0,21.0,13.0,6.0,2.0,41.0,0
+P02404,Logitech Table Model 2404,Home,Logitech,55538.59,Premium quality Table in Home category by Logitech.,"home, table, logitech",21.0,21.0,14.0,6.0,1.0,37.0,0
+P02451,Samsung Gaming Chair Model 2451,Gaming,Samsung,37594.08,Premium quality Gaming Chair in Gaming category by Samsung.,"gaming, gaming chair, samsung",21.0,21.0,13.0,4.0,4.0,45.0,0
+P00534,Apple Sunglasses Model 534,Accessories,Apple,32046.77,Premium quality Sunglasses in Accessories category by Apple.,"accessories, sunglasses, apple",21.0,21.0,15.0,2.0,4.0,41.0,0
+P01284,Apple Headphones Model 1284,Electronics,Apple,21815.02,Premium quality Headphones in Electronics category by Apple.,"electronics, headphones, apple",21.0,21.0,12.0,7.0,2.0,43.0,0
+P00785,Puma Chair Model 785,Home,Puma,29024.71,Premium quality Chair in Home category by Puma.,"home, chair, puma",21.0,21.0,13.0,5.0,3.0,43.0,0
+P01571,Philips Keyboard Model 1571,Electronics,Philips,31426.17,Premium quality Keyboard in Electronics category by Philips.,"electronics, keyboard, philips",21.0,21.0,16.0,5.0,0.0,31.0,0
+P01789,Samsung Novel Model 1789,Books,Samsung,19469.65,Premium quality Novel in Books category by Samsung.,"books, novel, samsung",21.0,21.0,14.0,3.0,4.0,43.0,0
